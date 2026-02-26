@@ -2,7 +2,7 @@
 
 Sou um entusiasta de tecnologia e estudante de Ciência da Computação. Adoro transformar ideias em código e estou sempre em busca de novos desafios.
 
-- 🔭 Atualmente estou focado em projetos de **Front-end**.
+- 🔭 Atualmente estou focado em projetos de **Python/AI/Data Science**.
 - 🌱 Estudando profundamente **Python, SQL e Machine Learning**.
 - 👯 Aberto a colaborações em projetos para iniciantes.
 - ⚡ Curiosidade: Gosto muito de jogar video game nas horas vagas 🎮, especialmente por RPGs e mundos de fantasia ⚔️🎲.
